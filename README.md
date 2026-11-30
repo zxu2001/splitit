@@ -11,6 +11,14 @@ This repository is the **starter template** for the CIS 285 Software Engineering
 
 **Do not modify the `.devcontainer/` folder or the existing migrations in `prisma/migrations/`.** The instructor grades by creating a Codespace on your `main` branch with exactly this configuration.
 
+### Troubleshooting
+
+| Problem | Fix |
+| --- | --- |
+| `next: not found` | Setup is still running or was interrupted. Wait a few minutes, or run `npm install`, then `npm run dev`. |
+| Browser shows **HTTP ERROR 502** | The port was forwarded before the app was ready. Make sure `npm run dev` is running, then in the **Ports** tab right-click port 3000 → **Stop Forwarding Port**, add port 3000 again, and open the new link. |
+| First page load is very slow | Next.js compiles each page on first visit (30–60 s on a 2-core Codespace). Refresh after a minute. |
+
 ### What the dev container does
 
 - Runs two containers: the app (Node 24) and PostgreSQL 17. The database is at `localhost:5432` (user `postgres`, password `1234`).
